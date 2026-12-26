@@ -20,8 +20,8 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Unzip the game
-        run: unzip -o kaiju-battle1-upload.zip
+      - name: kaiju-battle1-upload.zip
+        run: unzip -o kaiju-battle1-upload*2*.zip
 
       - name: Put the files in their folders
         run: |
